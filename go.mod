@@ -1,4 +1,4 @@
-module defragdrift
+module github.com/pandelisz/beamline
 
 go 1.25.0
 
